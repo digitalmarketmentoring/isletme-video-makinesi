@@ -1,0 +1,15 @@
+$dil dilinde kısa bir dikey video için yalnızca sesli okunacak metni yaz.
+İşletme: $isletme_adi
+Sektör: $sektor
+Semt: $semt
+Konu: $konu
+Doğrulanmış teklif: $teklif
+Yorum kelimesi: $yorum_kelimesi
+
+İlk cümlede müşterinin sorusunu sor. Tek bir uygulanabilir ipucu ver.
+İşletme adını ve semti doğal biçimde kullan. Son cümlede teklifi söyle ve
+izleyiciden yoruma tam olarak “$yorum_kelimesi” yazmasını iste.
+Yaklaşık 20–30 saniyelik, samimi bir konuşma olsun. Sen diye hitap et.
+Başlık, sahne talimatı, emoji, bağlantı ve etiket yazma.
+Fiyat, indirim, stok, müşteri öyküsü veya sonuç uydurma. Garanti verme.
+Gerekli bilgi eksikse metin yerine tek bir açıklayıcı soru sor.
